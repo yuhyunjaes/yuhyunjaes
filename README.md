@@ -1,7 +1,5 @@
 # 유현재
 
-순천향대학교 컴퓨터공학과에 재학 중인 웹 개발자입니다.
-
 포트폴리오: [yoohyunjae.com](https://yoohyunjae.com)
 
 ## 이력
